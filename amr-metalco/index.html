@@ -82,6 +82,9 @@ td.muted{color:#8a93a0}
 .shot img{display:block;width:100%;height:auto}
 .shot figcaption{font-size:12.5px;color:#6a7686;padding:8px 10px;line-height:1.5}
 .credit{font-size:13px;color:#6a7686;margin:12px 0 0}
+.gallery.photos{grid-template-columns:1fr}
+.gallery.photos .shot img{aspect-ratio:4/5;object-fit:cover;width:100%}
+@media(min-width:720px){.gallery.photos{grid-template-columns:1fr 1fr}}
 .steps{counter-reset:s;display:grid;gap:12px}
 .step{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px}
 .step .n{flex:none;width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px}
@@ -159,7 +162,7 @@ body.ac .step .n{background:#1d6fb8}
 </style>
 </head>
 <body class="kitchens">
-<div class="notice"><div class="wrap"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg></span><div><b>نموذج تجريبي غير رسمي.</b> الصفحة دي مش الموقع الرسمي لـعمرو ميتالكو لأحدث المطابخ، ومش تابعة لها ولا معتمدة منها. من إعداد عبدالرحمن محمد، مطور ويب من إسكندرية.</div></div></div>
+
 <header class="site"><div class="wrap">
   <div class="logo"><div class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 4v6M9 14h.01M13 14h.01M17 14h.01"/></svg></div><div><strong>عمرو ميتالكو لأحدث المطابخ</strong><span>مطابخ ألوميتال · البيطاش، العجمي، الإسكندرية</span></div></div>
   <a class="btn btn-primary cta-head" href="tel:+201210107002" style="min-height:44px;padding:10px 16px;font-size:15px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5h2.2l1.5 3.7-1.9 1.3a11.4 11.4 0 0 0 5.1 5.1l1.3-1.9 3.7 1.5v2.2c0 1.6-1.3 2.9-2.9 2.7C9.4 17.4 6.6 14.6 3.9 6.4 3.7 4.8 5 3.5 6.6 3.5Z"/></svg>اتصل</a>
@@ -188,9 +191,8 @@ body.ac .step .n{background:#1d6fb8}
     <div class="strip"><span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 4.5 4.5 10-10"/></svg> شحن مجاني لكل المحافظات</span></div>
     <h2>الشغل</h2>
     <p class="sub">صور شغل عمرو ميتالكو لأحدث المطابخ نفسهم، منشورة على صفحتهم على فيسبوك.</p>
-    <div class="gallery">
-      <figure class="shot"><img src="./photos/work-1.jpg" alt="مطبخ من شغلهم، صورة من صفحتهم على فيسبوك" loading="lazy" decoding="async"><figcaption>مطبخ من شغلهم، صورة من صفحتهم على فيسبوك</figcaption></figure><figure class="shot"><img src="./photos/work-2.jpg" alt="مطبخ من شغلهم، صورة من صفحتهم على فيسبوك" loading="lazy" decoding="async"><figcaption>مطبخ من شغلهم، صورة من صفحتهم على فيسبوك</figcaption></figure>
-      <div class="ph"><span>مكان باقي صور الشغل</span></div>
+    <div class="gallery photos">
+      <figure class="shot"><img src="./photos/work-1.jpg" alt="مطبخ من شغلهم، صورة من صفحتهم على فيسبوك" decoding="async"><figcaption>مطبخ من شغلهم، صورة من صفحتهم على فيسبوك</figcaption></figure><figure class="shot"><img src="./photos/work-2.jpg" alt="مطبخ من شغلهم، صورة من صفحتهم على فيسبوك" decoding="async"><figcaption>مطبخ من شغلهم، صورة من صفحتهم على فيسبوك</figcaption></figure>
     </div>
     <p class="credit">الصور من بوستات عمرو ميتالكو لأحدث المطابخ على فيسبوك، وحقها ليهم. لو عايزين أي صورة تتشال، بنشيلها في نفس اليوم.</p>
   </div>
