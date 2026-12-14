@@ -1,2 +1,8 @@
+# The demo pages carry <meta name="robots" content="noindex,nofollow">.
+# A search engine can only honour that directive if it is allowed to fetch the
+# page, so nothing here is blocked: a robots.txt block would hide the noindex
+# and the URLs could still be listed in results. Link-preview crawlers
+# (WhatsApp, Facebook, Telegram, LinkedIn, Slack, Discord, X) need to fetch the
+# pages too, so shared links show a preview card.
 User-agent: *
-Disallow: /
+Allow: /
