@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>مرح هاند ميد — كليم وتطريز يدوي (نسخة تجريبية)</title>
+<meta name="description" content="متجر تجريبي لمرح هاند ميد: كليم وتطريز يدوي من ورشة في الفسطاط.">
+<meta property="og:title" content="مرح هاند ميد — كليم وتطريز يدوي (نسخة تجريبية)">
+<meta property="og:description" content="متجر تجريبي لمرح هاند ميد: كليم وتطريز يدوي من ورشة في الفسطاط.">
+<meta property="og:image" content="https://abdorabe160.github.io/prospect-demos/marah-handmade/hero.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Tajawal',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;line-height:1.8;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:'Cairo',system-ui,'Segoe UI',Tahoma,sans-serif;margin:0;line-height:1.4}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+.demo-bar{background:#171614;color:#f4efe7;font-size:12px;padding:9px 16px;text-align:center;line-height:1.6}
+.demo-bar b{color:#ffd9a8}
+header.site{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:11px 0}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.mark{width:38px;height:38px;border-radius:12px;background:var(--brand);color:#fff;display:grid;place-items:center;font-family:'Cairo';font-weight:800;font-size:16px;flex:none}
+.brand b{font-family:'Cairo';font-size:16.5px;display:block}
+.brand small{display:block;font-size:11px;color:var(--muted);margin-top:-4px}
+.nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0;font-size:14px;font-weight:500}
+.nav ul a{text-decoration:none;opacity:.8}
+.nav ul a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;border-radius:13px;background:var(--brand);color:#fff;text-decoration:none;font-weight:700;font-size:14.5px;border:1px solid var(--brand);cursor:pointer}
+.btn.ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn.sm{padding:9px 14px;font-size:13px;border-radius:11px}
+.hero{display:grid;grid-template-columns:1.02fr .98fr;gap:38px;align-items:center;padding:40px 0 30px}
+.hero h1{font-size:39px;font-weight:800;letter-spacing:-.4px}
+.hero .lead{font-size:16.5px;color:var(--muted);margin:14px 0 24px;max-width:46ch}
+.hero figure{margin:0}
+.hero img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:24px;display:block;box-shadow:0 18px 40px -24px rgba(0,0,0,.45)}
+.cta-row{display:flex;gap:10px;flex-wrap:wrap}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding-bottom:10px}
+.strip div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:13px 15px;font-size:13.5px;font-weight:600;display:flex;gap:9px;align-items:center}
+.strip svg{width:19px;height:19px;flex:none;color:var(--brand)}
+section{padding:38px 0}
+.sec-head{margin-bottom:20px}
+.sec-head h2{font-size:26px}
+.sec-head p{margin:7px 0 0;color:var(--muted);font-size:14.5px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block}
+.card .body{padding:13px 14px 15px;display:flex;flex-direction:column;gap:5px;flex:1}
+.card h3{font-size:15.5px}
+.card p{margin:0;font-size:12.5px;color:var(--muted);line-height:1.65}
+.price{display:flex;align-items:center;gap:7px;margin-top:8px}
+.price b{font-family:'Cairo';font-size:16.5px}
+.tag{font-size:10px;font-weight:700;color:var(--brand);background:var(--soft);padding:2px 7px;border-radius:999px}
+.card .add{margin-top:10px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
+.step .n{width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-family:'Cairo';font-weight:800;font-size:14px;margin-bottom:10px}
+.step h3{font-size:15.5px;margin-bottom:4px}
+.step p{margin:0;font-size:13px;color:var(--muted)}
+.band{display:grid;grid-template-columns:1fr 1fr;align-items:stretch;background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.band img{width:100%;height:100%;min-height:260px;object-fit:cover;display:block}
+.band .txt{padding:26px 24px}
+.band h2{font-size:22px;margin-bottom:10px}
+.band p{margin:0 0 10px;font-size:14px;color:var(--muted)}
+.facts{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px;font-size:13.5px}
+.facts li{display:flex;gap:9px;align-items:flex-start}
+.facts span{color:var(--brand);font-weight:800}
+.note{background:var(--soft);border:1px dashed var(--brand);border-radius:20px;padding:22px}
+.note h3{font-size:18px;margin-bottom:6px}
+.hnd{display:inline-block;direction:ltr;unicode-bidi:isolate;white-space:nowrap;font-family:system-ui,Tahoma,sans-serif;font-size:.92em}
+.note p{margin:0;font-size:14px;color:var(--muted)}
+.note ul{margin:12px 0 16px;padding-inline-start:18px;font-size:13.5px;display:grid;gap:6px}
+footer{border-top:1px solid var(--line);padding:24px 0 44px;font-size:12px;color:var(--muted)}
+footer b{color:var(--ink)}
+.credits{margin-top:12px;font-size:10.5px;line-height:1.95;opacity:.85}
+.credits a{text-decoration:none;border-bottom:1px dotted currentColor}
+@media(max-width:900px){
+ .hero{grid-template-columns:1fr;gap:20px;padding:24px 0 18px}
+ .hero h1{font-size:29px}.hero .lead{font-size:15px;margin:12px 0 18px}
+ .nav ul{display:none}
+ .strip{grid-template-columns:1fr;gap:8px}
+ .grid{grid-template-columns:1fr 1fr;gap:10px}
+ .steps{grid-template-columns:1fr}
+ .band{grid-template-columns:1fr}.band img{min-height:190px}
+ section{padding:28px 0}
+ .sec-head h2{font-size:21px}
+ .card h3{font-size:14px}.card p{font-size:11.5px}
+ .card .body{padding:10px 11px 12px}
+ .price b{font-size:15px}
+ .demo-bar{font-size:11px;padding:8px 12px}
+ .brand b{font-size:15px}
+}
+</style>
+</head>
+<body style="--brand:#B4472E;--soft:#FBEDE6;--bg:#FBF7F1;--ink:#2A211C;--muted:#7A6A60;--line:#EBE0D4">
+<div class="demo-bar">نسخة تجريبية من متجر <b>مرح هاند ميد</b> للعرض فقط — دي مش صفحتهم الرسمية. الصور من مكتبة صور مرخّصة، والأسعار والمواصفات اللي تحت تجريبية.</div>
+<header class="site"><div class="wrap"><div class="nav">
+  <div class="brand"><div class="mark">م</div><div><b>مرح هاند ميد</b><small>كليم وتطريز يدوي</small></div></div>
+  <ul><li><a href="#products">المنتجات</a></li><li><a href="#how">إزاي تطلب</a></li><li><a href="#about">عن الورشة</a></li></ul>
+  <a class="btn sm" href="https://instagram.com/marahhandmade_" target="_blank" rel="noopener">اطلب على إنستجرام</a>
+</div></div></header>
+
+<main class="wrap">
+  <div class="hero">
+    <div>
+      <h1>كليم وتطريز بإيد مصرية</h1>
+      <p class="lead">قطع كليم وتطريز يدوي من ورشة في الفسطاط. تختار القطعة والمقاس، وتشوف السعر قبل ما تطلب.</p>
+      <div class="cta-row">
+        <a class="btn" href="#products">اتفرج على المنتجات</a>
+        <a class="btn ghost" href="https://instagram.com/marahhandmade_" target="_blank" rel="noopener">كلّمنا على إنستجرام</a>
+      </div>
+    </div>
+    <figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Niche_Kilim.jpg/1920px-Niche_Kilim.jpg" alt="قطع كليم منسوجة بألوان ترابية معلّقة على حيطة" width="1200" height="750"></figure>
+  </div>
+
+  <div class="strip">
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4 12 22l-9-9V4h9z"/><circle cx="7.5" cy="7.5" r="1.2" fill="currentColor" stroke="none"/></svg><span>السعر ظاهر على كل منتج</span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M11 18.5h2"/></svg><span>الطلب من الموبايل في دقيقة</span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.5h12v19l-3-2-3 2-3-2-3 2z"/><path d="M9 7h6M9 11h6"/></svg><span>الطلب بيوصلك مكتوب بالتفاصيل</span></div>
+  </div>
+
+  <section id="products">
+    <div class="sec-head"><h2>قطع من الورشة</h2><p>كل قطعة بتتنفّذ بالمقاس اللي تطلبه.</p></div>
+    <div class="grid"><article class="card">
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Eastern_Anatolian_kilim%2C_20th_century%2C_Ya%C5%9Far_Museum.jpg/1920px-Eastern_Anatolian_kilim%2C_20th_century%2C_Ya%C5%9Far_Museum.jpg" alt="قطعة كليم منسوجة بألوان حمراء وذهبية" width="900" height="1125" loading="lazy">
+  <div class="body">
+    <h3>كليم هاند ميد</h3>
+    <p>قطعة كليم منسوجة على النول، مقاس ١٥٠×١٠٠ تقريبًا.</p>
+    <div class="price"><b>٢٫٤٠٠ ج.م</b><span class="tag">سعر تجريبي</span></div>
+    <a class="btn ghost sm add" href="https://instagram.com/marahhandmade_" target="_blank" rel="noopener">اطلب</a>
+  </div>
+</article><article class="card">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/69/Farwayart-Persian-ethnic-embroidery-textile5.jpg" alt="خدادية مطرزة بخيوط ملوّنة" width="900" height="1125" loading="lazy">
+  <div class="body">
+    <h3>خدادية مطرزة</h3>
+    <p>خدادية ٤٥×٤٥ بتطريز يدوي بخيوط ملوّنة.</p>
+    <div class="price"><b>٤٥٠ ج.م</b><span class="tag">سعر تجريبي</span></div>
+    <a class="btn ghost sm add" href="https://instagram.com/marahhandmade_" target="_blank" rel="noopener">اطلب</a>
+  </div>
+</article><article class="card">
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/CAT_HAND_EMBROIDERY.jpg/1920px-CAT_HAND_EMBROIDERY.jpg" alt="تطريز يدوي مرسوم داخل طارة تطريز" width="900" height="1125" loading="lazy">
+  <div class="body">
+    <h3>تطريز على الطلب</h3>
+    <p>تطريز يدوي بالاسم أو الرسمة اللي تختارها، جاهز للتعليق أو الإهداء.</p>
+    <div class="price"><b>٦٥٠ ج.م</b><span class="tag">سعر تجريبي</span></div>
+    <a class="btn ghost sm add" href="https://instagram.com/marahhandmade_" target="_blank" rel="noopener">اطلب</a>
+  </div>
+</article><article class="card">
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Skyros_Embroideries_MMGC.jpg/1920px-Skyros_Embroideries_MMGC.jpg" alt="قطع قماش مطرزة بخيوط حريرية" width="900" height="1125" loading="lazy">
+  <div class="body">
+    <h3>قطعة تطريز</h3>
+    <p>تطريز يدوي على قماش كتان، يتعمل بالمقاس اللي تطلبه.</p>
+    <div class="price"><b>٧٠٠ ج.م</b><span class="tag">سعر تجريبي</span></div>
+    <a class="btn ghost sm add" href="https://instagram.com/marahhandmade_" target="_blank" rel="noopener">اطلب</a>
+  </div>
+</article></div>
+  </section>
+
+  <section id="how">
+    <div class="sec-head"><h2>إزاي تطلب</h2><p>تلات خطوات، من غير ما تبعت رسالة وتستنى رد.</p></div>
+    <div class="steps">
+      <div class="step"><div class="n">١</div><h3>تختار المنتج</h3><p>تدوس «اطلب» على المنتج اللي عاجبك وتحدد المقاس أو اللون.</p></div>
+      <div class="step"><div class="n">٢</div><h3>تكتب بياناتك</h3><p>الاسم، رقم الموبايل، والعنوان اللي تحب تستلم عليه.</p></div>
+      <div class="step"><div class="n">٣</div><h3>بنأكد ونشحن</h3><p>الطلب بيوصل مكتوب بالمقاس والعنوان، ويتأكد قبل الشحن.</p></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="band">
+      <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/A_lot_of_hand-embroidery_%2812416732403%29.jpg/1920px-A_lot_of_hand-embroidery_%2812416732403%29.jpg" alt="خياطة وتطريز على ماكينة في الورشة" width="1200" height="675">
+      <div class="txt">
+        <h2>الورشة في الفسطاط</h2>
+        <p>مرح هاند ميد شغل كليم وتطريز يدوي، والورشة في مصر القديمة. الشغل كله بإيد، والتطريز بيتعمل خيط بخيط.</p>
+        <ul class="facts"><li><span>•</span> ورشة في ٣٤ سوق الفسطاط، مصر القديمة</li><li><span>•</span> تصميم وتنفيذ: ناهد أمين</li><li><span>•</span> الطلب حاليًا بالرسايل على إنستجرام</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="note">
+      <h3>المتجر ده نسخة تجريبية عملناها لـ<span class="hnd" dir="ltr">@marahhandmade_</span></h3>
+      <p>الهدف إننا نوريكم شكل المتجر باسمكم، قبل أي حاجة رسمية.</p>
+      <ul>
+        <li>كل منتج ليه صورة وسعر ومقاسات، فمش كل عميل هيبعت DM يسأل «بكام؟»</li>
+        <li>الطلب بيوصلك مكتوب: المنتج، المقاس، العنوان، رقم الموبايل</li>
+        <li>الصفحة بتفتح على الموبايل بسرعة، والصور بتتحمّل لوحدها</li>
+      </ul>
+      <p>لو حابين نكمّلوه باسمكم وبمنتجاتكم وصوركم، ردّوا على الرسالة وهنبعتلكم التفاصيل.</p>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <div><b>مرح هاند ميد</b> — نسخة تجريبية للعرض، مش المتجر الرسمي. المنتجات والأسعار على الصفحة للتوضيح بس.</div>
+  <div class="credits">الصور: غير معروف — Public domain — <a href="https://commons.wikimedia.org/wiki/File:Niche_Kilim.jpg" target="_blank" rel="noopener">المصدر</a> · Koray — CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:Eastern_Anatolian_kilim,_20th_century,_Ya%C5%9Far_Museum.jpg" target="_blank" rel="noopener">المصدر</a> · சுபாஷ்குமார் ரகுபாரதி — CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:CAT_HAND_EMBROIDERY.jpg" target="_blank" rel="noopener">المصدر</a> · Sr3207 — CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:Farwayart-Persian-ethnic-embroidery-textile5.jpg" target="_blank" rel="noopener">المصدر</a> · Catlemur — CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:Skyros_Embroideries_MMGC.jpg" target="_blank" rel="noopener">المصدر</a> · Scott Dexter from Brooklyn, US — CC BY-SA 2.0 — <a href="https://commons.wikimedia.org/wiki/File:A_lot_of_hand-embroidery_(12416732403).jpg" target="_blank" rel="noopener">المصدر</a><br>لو أي صورة مش مناسبة ليكم، بنشيلها في نفس اليوم.</div>
+</div></footer>
+</body>
+</html>

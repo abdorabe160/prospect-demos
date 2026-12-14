@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>لا كانديلا — شمع معطّر (نسخة تجريبية)</title>
+<meta name="description" content="متجر تجريبي لـ La Candela: شمع معطّر، برطمانات وتيلايتس وبوكسات هدايا.">
+<meta property="og:title" content="لا كانديلا — شمع معطّر (نسخة تجريبية)">
+<meta property="og:description" content="متجر تجريبي لـ La Candela: شمع معطّر، برطمانات وتيلايتس وبوكسات هدايا.">
+<meta property="og:image" content="https://abdorabe160.github.io/prospect-demos/la-candela/hero.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Tajawal',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;line-height:1.8;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:'Cairo',system-ui,'Segoe UI',Tahoma,sans-serif;margin:0;line-height:1.4}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+.demo-bar{background:#171614;color:#f4efe7;font-size:12px;padding:9px 16px;text-align:center;line-height:1.6}
+.demo-bar b{color:#ffd9a8}
+header.site{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:11px 0}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.mark{width:38px;height:38px;border-radius:12px;background:var(--brand);color:#fff;display:grid;place-items:center;font-family:'Cairo';font-weight:800;font-size:16px;flex:none}
+.brand b{font-family:'Cairo';font-size:16.5px;display:block}
+.brand small{display:block;font-size:11px;color:var(--muted);margin-top:-4px}
+.nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0;font-size:14px;font-weight:500}
+.nav ul a{text-decoration:none;opacity:.8}
+.nav ul a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;border-radius:13px;background:var(--brand);color:#fff;text-decoration:none;font-weight:700;font-size:14.5px;border:1px solid var(--brand);cursor:pointer}
+.btn.ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn.sm{padding:9px 14px;font-size:13px;border-radius:11px}
+.hero{display:grid;grid-template-columns:1.02fr .98fr;gap:38px;align-items:center;padding:40px 0 30px}
+.hero h1{font-size:39px;font-weight:800;letter-spacing:-.4px}
+.hero .lead{font-size:16.5px;color:var(--muted);margin:14px 0 24px;max-width:46ch}
+.hero figure{margin:0}
+.hero img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:24px;display:block;box-shadow:0 18px 40px -24px rgba(0,0,0,.45)}
+.cta-row{display:flex;gap:10px;flex-wrap:wrap}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding-bottom:10px}
+.strip div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:13px 15px;font-size:13.5px;font-weight:600;display:flex;gap:9px;align-items:center}
+.strip svg{width:19px;height:19px;flex:none;color:var(--brand)}
+section{padding:38px 0}
+.sec-head{margin-bottom:20px}
+.sec-head h2{font-size:26px}
+.sec-head p{margin:7px 0 0;color:var(--muted);font-size:14.5px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block}
+.card .body{padding:13px 14px 15px;display:flex;flex-direction:column;gap:5px;flex:1}
+.card h3{font-size:15.5px}
+.card p{margin:0;font-size:12.5px;color:var(--muted);line-height:1.65}
+.price{display:flex;align-items:center;gap:7px;margin-top:8px}
+.price b{font-family:'Cairo';font-size:16.5px}
+.tag{font-size:10px;font-weight:700;color:var(--brand);background:var(--soft);padding:2px 7px;border-radius:999px}
+.card .add{margin-top:10px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
+.step .n{width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-family:'Cairo';font-weight:800;font-size:14px;margin-bottom:10px}
+.step h3{font-size:15.5px;margin-bottom:4px}
+.step p{margin:0;font-size:13px;color:var(--muted)}
+.band{display:grid;grid-template-columns:1fr 1fr;align-items:stretch;background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.band img{width:100%;height:100%;min-height:260px;object-fit:cover;display:block}
+.band .txt{padding:26px 24px}
+.band h2{font-size:22px;margin-bottom:10px}
+.band p{margin:0 0 10px;font-size:14px;color:var(--muted)}
+.facts{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px;font-size:13.5px}
+.facts li{display:flex;gap:9px;align-items:flex-start}
+.facts span{color:var(--brand);font-weight:800}
+.note{background:var(--soft);border:1px dashed var(--brand);border-radius:20px;padding:22px}
+.note h3{font-size:18px;margin-bottom:6px}
+.hnd{display:inline-block;direction:ltr;unicode-bidi:isolate;white-space:nowrap;font-family:system-ui,Tahoma,sans-serif;font-size:.92em}
+.note p{margin:0;font-size:14px;color:var(--muted)}
+.note ul{margin:12px 0 16px;padding-inline-start:18px;font-size:13.5px;display:grid;gap:6px}
+footer{border-top:1px solid var(--line);padding:24px 0 44px;font-size:12px;color:var(--muted)}
+footer b{color:var(--ink)}
+.credits{margin-top:12px;font-size:10.5px;line-height:1.95;opacity:.85}
+.credits a{text-decoration:none;border-bottom:1px dotted currentColor}
+@media(max-width:900px){
+ .hero{grid-template-columns:1fr;gap:20px;padding:24px 0 18px}
+ .hero h1{font-size:29px}.hero .lead{font-size:15px;margin:12px 0 18px}
+ .nav ul{display:none}
+ .strip{grid-template-columns:1fr;gap:8px}
+ .grid{grid-template-columns:1fr 1fr;gap:10px}
+ .steps{grid-template-columns:1fr}
+ .band{grid-template-columns:1fr}.band img{min-height:190px}
+ section{padding:28px 0}
+ .sec-head h2{font-size:21px}
+ .card h3{font-size:14px}.card p{font-size:11.5px}
+ .card .body{padding:10px 11px 12px}
+ .price b{font-size:15px}
+ .demo-bar{font-size:11px;padding:8px 12px}
+ .brand b{font-size:15px}
+}
+</style>
+</head>
+<body style="--brand:#B8742B;--soft:#FBF0E2;--bg:#FDF9F3;--ink:#241E1A;--muted:#7C6A5B;--line:#EEE1D0">
+<div class="demo-bar">نسخة تجريبية من متجر <b>لا كانديلا</b> للعرض فقط — دي مش صفحتهم الرسمية. الصور من مكتبة صور مرخّصة، والأسعار والمواصفات اللي تحت تجريبية.</div>
+<header class="site"><div class="wrap"><div class="nav">
+  <div class="brand"><div class="mark">L</div><div><b>لا كانديلا</b><small>شمع معطّر</small></div></div>
+  <ul><li><a href="#products">المنتجات</a></li><li><a href="#how">إزاي تطلب</a></li><li><a href="#about">عن البراند</a></li></ul>
+  <a class="btn sm" href="https://instagram.com/lacandelaa22" target="_blank" rel="noopener">اطلب على إنستجرام</a>
+</div></div></header>
+
+<main class="wrap">
+  <div class="hero">
+    <div>
+      <h1>شمع معطّر بيعمل جوه البيت</h1>
+      <p class="lead">برطمانات شمع معطّر وتيلايتس وبوكسات هدايا. تختار الريحة، وتشوف السعر والمدة قبل ما تطلب.</p>
+      <div class="cta-row">
+        <a class="btn" href="#products">اتفرج على المنتجات</a>
+        <a class="btn ghost" href="https://instagram.com/lacandelaa22" target="_blank" rel="noopener">كلّمنا على إنستجرام</a>
+      </div>
+    </div>
+    <figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/3_Teelichter_in_Schraubgl%C3%A4sern.JPG/1920px-3_Teelichter_in_Schraubgl%C3%A4sern.JPG" alt="برطمانات شمع مشتعلة على ترابيزة بالليل" width="1200" height="750"></figure>
+  </div>
+
+  <div class="strip">
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4 12 22l-9-9V4h9z"/><circle cx="7.5" cy="7.5" r="1.2" fill="currentColor" stroke="none"/></svg><span>السعر ظاهر على كل منتج</span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M11 18.5h2"/></svg><span>الطلب من الموبايل في دقيقة</span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.5h12v19l-3-2-3 2-3-2-3 2z"/><path d="M9 7h6M9 11h6"/></svg><span>الطلب بيوصلك مكتوب بالتفاصيل</span></div>
+  </div>
+
+  <section id="products">
+    <div class="sec-head"><h2>من تشكيلة الشمع</h2><p>ريحات هادية، وكل حاجة معمولة بالطلب.</p></div>
+    <div class="grid"><article class="card">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/3_jugs.jpg" alt="برطمانات شمع معطّر بلون عسلي" width="900" height="1125" loading="lazy">
+  <div class="body">
+    <h3>شمعة في برطمان</h3>
+    <p>برطمان زجاج ٢٠٠ جرام، شمع صويا معطّر، بيقعد ٣٥ ساعة تقريبًا.</p>
+    <div class="price"><b>٣٢٠ ج.م</b><span class="tag">سعر تجريبي</span></div>
+    <a class="btn ghost sm add" href="https://instagram.com/lacandelaa22" target="_blank" rel="noopener">اطلب</a>
+  </div>
+</article><article class="card">
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/DFC_6190_Warm_candlelight_glowing_softly_inside_glass_holders_casting_a_cozy_peaceful_ambiance.jpg/1920px-DFC_6190_Warm_candlelight_glowing_softly_inside_glass_holders_casting_a_cozy_peaceful_ambiance.jpg" alt="شمع مشتعل جوه شمعدانات زجاج" width="900" height="1125" loading="lazy">
+  <div class="body">
+    <h3>شمعدان زجاج</h3>
+    <p>طقم ٣ شمعدانات زجاج صغيرة للمناسبات والديكور.</p>
+    <div class="price"><b>٥٤٠ ج.م</b><span class="tag">سعر تجريبي</span></div>
+    <a class="btn ghost sm add" href="https://instagram.com/lacandelaa22" target="_blank" rel="noopener">اطلب</a>
+  </div>
+</article><article class="card">
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Soy_tealight_candles.jpg/1920px-Soy_tealight_candles.jpg" alt="تيلايتس ملوّنة مرصوصة" width="900" height="1125" loading="lazy">
+  <div class="body">
+    <h3>تيلايتس ملوّنة</h3>
+    <p>٦ تيلايتس بألوان مختلفة، للهدايا والتوزيعات.</p>
+    <div class="price"><b>١٨٠ ج.م</b><span class="tag">سعر تجريبي</span></div>
+    <a class="btn ghost sm add" href="https://instagram.com/lacandelaa22" target="_blank" rel="noopener">اطلب</a>
+  </div>
+</article><article class="card">
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Decorative_candle_and_flowers.jpg/1920px-Decorative_candle_and_flowers.jpg" alt="بوكس هدية فيه شمعة وزهور مجففة" width="900" height="1125" loading="lazy">
+  <div class="body">
+    <h3>بوكس هدية</h3>
+    <p>شمعة + زهور مجففة + كبريت في بوكس أسود، جاهز للإهداء.</p>
+    <div class="price"><b>٦٥٠ ج.م</b><span class="tag">سعر تجريبي</span></div>
+    <a class="btn ghost sm add" href="https://instagram.com/lacandelaa22" target="_blank" rel="noopener">اطلب</a>
+  </div>
+</article></div>
+  </section>
+
+  <section id="how">
+    <div class="sec-head"><h2>إزاي تطلب</h2><p>تلات خطوات، من غير ما تبعت رسالة وتستنى رد.</p></div>
+    <div class="steps">
+      <div class="step"><div class="n">١</div><h3>تختار المنتج</h3><p>تدوس «اطلب» على المنتج اللي عاجبك وتحدد المقاس أو اللون.</p></div>
+      <div class="step"><div class="n">٢</div><h3>تكتب بياناتك</h3><p>الاسم، رقم الموبايل، والعنوان اللي تحب تستلم عليه.</p></div>
+      <div class="step"><div class="n">٣</div><h3>بنأكد ونشحن</h3><p>الطلب بيوصل مكتوب بالمقاس والعنوان، ويتأكد قبل الشحن.</p></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="band">
+      <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/CANDLES_%284263067031%29.jpg/1920px-CANDLES_%284263067031%29.jpg" alt="صفوف شمع صغير مشتعل في كوبايات" width="1200" height="675">
+      <div class="txt">
+        <h2>شغل بياخد وقته</h2>
+        <p>لا كانديلا شمع معطّر بيتعمل بالطلب. كل دفعة بتاخد من ٥ لـ ١٥ يوم، والتوصيل لكل المحافظات.</p>
+        <ul class="facts"><li><span>•</span> البراند بتاع آية جبريل</li><li><span>•</span> الطلبات بتاخد من ٥ لـ ١٥ يوم</li><li><span>•</span> توصيل لكل محافظات مصر</li><li><span>•</span> الطلب حاليًا بالـ DM على إنستجرام</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="note">
+      <h3>المتجر ده نسخة تجريبية عملناها لـ<span class="hnd" dir="ltr">@lacandelaa22</span></h3>
+      <p>الهدف إننا نوريكم شكل المتجر باسمكم، قبل أي حاجة رسمية.</p>
+      <ul>
+        <li>كل منتج ليه صورة وسعر ومقاسات، فمش كل عميل هيبعت DM يسأل «بكام؟»</li>
+        <li>الطلب بيوصلك مكتوب: المنتج، المقاس، العنوان، رقم الموبايل</li>
+        <li>الصفحة بتفتح على الموبايل بسرعة، والصور بتتحمّل لوحدها</li>
+      </ul>
+      <p>لو حابين نكمّلوه باسمكم وبمنتجاتكم وصوركم، ردّوا على الرسالة وهنبعتلكم التفاصيل.</p>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <div><b>لا كانديلا</b> — نسخة تجريبية للعرض، مش المتجر الرسمي. المنتجات والأسعار على الصفحة للتوضيح بس.</div>
+  <div class="credits">الصور: 4028mdk09 — CC BY-SA 3.0 — <a href="https://commons.wikimedia.org/wiki/File:3_Teelichter_in_Schraubgl%C3%A4sern.JPG" target="_blank" rel="noopener">المصدر</a> · Bbeezboutiquecandles — CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:3_jugs.jpg" target="_blank" rel="noopener">المصدر</a> · PattayaPatrol — CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:DFC_6190_Warm_candlelight_glowing_softly_inside_glass_holders_casting_a_cozy_peaceful_ambiance.jpg" target="_blank" rel="noopener">المصدر</a> · lindsay.dee.bunny — CC BY 2.0 — <a href="https://commons.wikimedia.org/wiki/File:Soy_tealight_candles.jpg" target="_blank" rel="noopener">المصدر</a> · Sindugab — CC0 — <a href="https://commons.wikimedia.org/wiki/File:Decorative_candle_and_flowers.jpg" target="_blank" rel="noopener">المصدر</a> · KNOW MALTA by Peter Grima — CC BY-SA 2.0 — <a href="https://commons.wikimedia.org/wiki/File:CANDLES_(4263067031).jpg" target="_blank" rel="noopener">المصدر</a><br>لو أي صورة مش مناسبة ليكم، بنشيلها في نفس اليوم.</div>
+</div></footer>
+</body>
+</html>
