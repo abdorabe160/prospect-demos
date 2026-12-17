@@ -20,7 +20,7 @@ def cap(lang, c, prefix):
       <h2 class="section-title">{s['title']}</h2>
       <p class="section-lead">{s['lead']}</p>
       <figure class="cap-fig">
-        <img src="{prefix}assets/img/cold-storage-900.webp" width="900" height="600" alt="{s['img_alt']}" loading="lazy" decoding="async">
+        <img src="{prefix}assets/img/cold-storage-900.webp" width="900" height="600" alt="{s['img_alt']}" decoding="async">
       </figure>
     </div>
     <ul class="cap-rows">{rows}</ul>
@@ -34,7 +34,7 @@ def process(lang, c, prefix):
     for i, st in enumerate(p["steps"]):
         im = p["imgs"][i]
         items.append(f"""      <li class="step">
-        <figure class="step-fig"><img src="{prefix}assets/img/{im['src']}-480.webp" width="480" height="320" alt="{im['alt']}" loading="lazy" decoding="async"></figure>
+        <figure class="step-fig"><img src="{prefix}assets/img/{im['src']}-480.webp" width="480" height="320" alt="{im['alt']}" decoding="async"></figure>
         <span class="step-n" dir="ltr">{st['n']}</span>
         <h3 class="step-t">{st['t']}</h3>
         <p class="step-d">{st['d']}</p>
@@ -69,7 +69,7 @@ def quality(lang, c, prefix):
       <ul class="certs">{certs}</ul>
     </div>
     <figure class="quality-fig">
-      <img src="{prefix}assets/img/fruit-conveyor-900.webp" width="900" height="675" alt="{q['img_alt']}" loading="lazy" decoding="async">
+      <img src="{prefix}assets/img/fruit-conveyor-900.webp" width="900" height="675" alt="{q['img_alt']}" decoding="async">
     </figure>
   </div>
 </section>"""

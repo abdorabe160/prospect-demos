@@ -197,10 +197,10 @@ def about(lang, c, prefix):
   <div class="wrap about-grid">
     <div class="about-media">
       <figure class="about-fig">
-        <img src="{prefix}assets/img/field-egypt-900.webp" width="900" height="506" alt="{a['img_alt']}" loading="lazy" decoding="async">
+        <img src="{prefix}assets/img/field-egypt-900.webp" width="900" height="506" alt="{a['img_alt']}" decoding="async">
       </figure>
       <figure class="about-fig about-fig--small">
-        <img src="{prefix}assets/img/production-line-480.webp" width="480" height="270" alt="{a['img2_alt']}" loading="lazy" decoding="async">
+        <img src="{prefix}assets/img/production-line-480.webp" width="480" height="270" alt="{a['img2_alt']}" decoding="async">
       </figure>
     </div>
     <div class="about-copy">
