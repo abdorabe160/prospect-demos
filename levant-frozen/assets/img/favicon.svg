@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Levant Frozen">
+  <rect width="64" height="64" rx="15" fill="#0d2b21"/>
+  <path d="M15 45c0-14 10-24 24.6-24.6C39.9 34.8 29.6 44.7 15 45Z" fill="#b7e75e"/>
+  <path d="M15 45c6-6.5 11.7-11.7 19.3-16" fill="none" stroke="#0d2b21" stroke-width="2.4" stroke-linecap="round"/>
+</svg>
